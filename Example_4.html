@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example 3</title>
+    <h1><center>Example 4</center></h1>
+</head>
+<body>
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background: linear-gradient(120deg, #4b2cbf, #ff416c, #00c9ff, #92fe9d);
+            background-size: 300% 300%;
+            animation: gradientShift 8s ease-in-out infinite;
+            position: relative;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+    <script src="Exercise_4.js"></script>
+    <p style="color: blue; font-weight: bold; text-align: center;">Open the console to see the output of the JavaScript code jeje</p>
+</body>
+</html>
